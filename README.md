@@ -1,3 +1,5 @@
+
+
 # pySpatial: Generating 3D Visual Programs for Zero-Shot Spatial Reasoning
 
 <a href="https://pyspatial.github.io/"><img src='https://img.shields.io/badge/Website-pySpatial-green' alt='Website'></a>
@@ -20,7 +22,7 @@ Update requirements.txt with correct CUDA version for PyTorch and cuUML, i.e., r
 conda create -n pySpatial python=3.10
 conda activate  pySpatial
 pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu126 # change to your CUDA version 
-pip3 install -r requirement.txt
+pip3 install -r requirements.txt
 ```
 
 Add API key to enable VLM query
@@ -70,8 +72,6 @@ This work is built on other amazing research works and open-source projects, tha
 
 - [VGGT](https://github.com/facebookresearch/vggt) and [CUT3R](https://github.com/CUT3R/CUT3R)
 - [MindCube](https://github.com/mll-lab-nu/MindCube) and [VPGen](https://github.com/j-min/VPGen)
-
-
 
 
 
